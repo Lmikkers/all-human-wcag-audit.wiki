@@ -53,3 +53,8 @@ Daarna heb ik gekeken naar focus en de hover state, of dit ook opvalt. Ze verand
 
 De website maakt _geen_ gebruik van **landmarks**, zoals header, main en footer. Maar gebruikt divs. Als de website de divs vervangt door landmarks, kan een screenreader springen naar een landmark en dat werkt een stuk fijner.
 
+
+***
+
+## Kleurcontrast testen 
+> Met de app Colour Contrast Analyzer
