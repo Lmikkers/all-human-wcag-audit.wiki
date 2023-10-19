@@ -59,34 +59,41 @@ De website maakt _geen_ gebruik van **landmarks**, zoals header, main en footer.
 ## Kleurcontrast testen 
 > Met de app Colour Contrast Analyzer
 
-**1. Check the contrast for all normal-sized text.**
+### 1. Check the contrast for all normal-sized text.
+
 Voor normale tekst zie ik in de footer dat het niet helemaal leesbaar is, maar verder is het allemaal leesbaar.
 
-**2. Task: Check the contrast for all large-sized text.**
-De h1 tekst is niet goed leesbaar door lichte achtergrond foto's (header slider).
+### 2. Check the contrast for all large-sized text.
 
-**3. Task: Check the contrast for all icons.**
-Voor de rode button met witte tekst
+De h1 tekst is niet goed leesbaar door lichte achtergrond foto's (header slider). (zie foto bij .5)
+
+### 3. Check the contrast for all icons.
+
+De rode button met witte tekst is de contrast niet helemaal goed, zie afbeelding hieronder.
 
 <img width="500" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/930a5368-3433-4d1c-96e5-8fcaac4df975">
 
 
-**4. Task: Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.).**
+### 4. Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.).
+
 Op deze buttons is de border niet goed qua contrast, zie afbeelding:
 
-<img width="500" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/e128488c-df07-4f96-83bc-4c6e353d9544">
+<img width="750" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/e128488c-df07-4f96-83bc-4c6e353d9544">
 
 
-**5. Task: Check text that overlaps images or video.**
+### 5. Check text that overlaps images or video.
+
 In de header afbeelding en menu gaat dit mis, daar heb je een lichte foto achtergrond met daar over witte tekst.
 
-<img width="500" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/c88a5c06-0918-4a1f-a48d-3172a87393d9">
+<img width="750" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/c88a5c06-0918-4a1f-a48d-3172a87393d9">
 
 Ook gaat het mis met een telefoonnummer die over een foto staat, door de rode kleur en achtergrond foto is dit niet helemaal goed te lezen.
 
-<img width="500" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/536f955f-31e6-445c-869a-87b12857417f">
+<img width="750" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/536f955f-31e6-445c-869a-87b12857417f">
 
 
-**6. Task: Check custom ::selection colors.**
+### 6. Check custom ::selection colors.
+
 Ze hebben geen custom ::selection, maar het is wel leesbaar:
-<img width="500" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/e5aa02f5-ed7e-41c0-84c4-31534c012a75">
+
+<img width="750" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/e5aa02f5-ed7e-41c0-84c4-31534c012a75">
