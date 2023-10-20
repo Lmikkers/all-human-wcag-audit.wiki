@@ -97,3 +97,7 @@ Ook gaat het mis met een telefoonnummer die over een foto staat, door de rode kl
 Ze hebben geen custom ::selection, maar het is wel leesbaar:
 
 <img width="750" src="https://github.com/Lmikkers/all-human-wcag-audit/assets/94455811/e5aa02f5-ed7e-41c0-84c4-31534c012a75">
+
+
+## Presentatie Audit
+**Voor de volgende keer zou ik dit anders doen**
