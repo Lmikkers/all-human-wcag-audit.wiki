@@ -100,6 +100,4 @@ Ze hebben geen custom ::selection, maar het is wel leesbaar:
 
 
 ## Presentatie Audit
-**Voor de volgende keer zou ik dit anders doen**
-
-* De oplossing erbij zetten.
+Nadat we in onze groep onze websites hadden gepresenteerd, deelden we allemaal onze bevindingen. Het viel op dat veel websites weinig aandacht besteden aan de toegankelijkheid ervan. Als feedback kreeg ik de suggestie om ook de mogelijke oplossingen te bespreken, wat zou ik doen om dit te verbeteren.
