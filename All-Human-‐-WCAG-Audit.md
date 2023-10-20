@@ -101,3 +101,5 @@ Ze hebben geen custom ::selection, maar het is wel leesbaar:
 
 ## Presentatie Audit
 **Voor de volgende keer zou ik dit anders doen**
+
+* De oplossing erbij zetten.
